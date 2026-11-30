@@ -1,5 +1,5 @@
 <?php
-/** @var $ctrl \bbn\mvc\ctrl */
+/** @var bbn\Mvc\Controller $ctrl */
 
 use bbn\X;
 
